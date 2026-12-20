@@ -1,0 +1,6 @@
+{
+  "name": "TaskPilot",
+  "description": "Multi-tenant AI task automation SaaS for B2B lead verification, invoice follow-up reminders, and e-commerce catalog cleanup with human-in-the-loop review, GST billing, and DPDP-aware privacy controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
